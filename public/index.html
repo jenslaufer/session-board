@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<title>Session-Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="head">
+    <h1 id="date"></h1>
+    <a id="nav" class="nav" href="#archiv">Archiv</a>
+    <button id="refresh" class="refresh" type="button"><span id="updated"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10a6 6 0 1 1-1.8-4.3M16 3.5v3.7h-3.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <nav id="filters" class="filters" aria-label="Projekte"></nav>
+</header>
+<main id="board" aria-live="polite"></main>
+<section id="archive" class="archive" hidden>
+  <input id="q" type="search" placeholder="Suchen" autocomplete="off" aria-label="Archiv durchsuchen">
+  <div id="archive-list"></div>
+</section>
+<p id="notice" class="notice"></p>
+<div id="backdrop" class="backdrop" hidden></div>
+<section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden></section>
+<div id="toast" class="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
