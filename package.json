@@ -1,0 +1,29 @@
+{
+  "name": "session-board",
+  "version": "0.1.0",
+  "description": "See at a glance which Claude Code sessions need you, which are running and which can go.",
+  "type": "module",
+  "bin": {
+    "session-board": "bin/session-board.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "public"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "e2e": "playwright test",
+    "eval": "node scripts/eval-classify.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  }
+}
